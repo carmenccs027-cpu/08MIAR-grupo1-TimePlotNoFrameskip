@@ -1,6 +1,6 @@
 # Proyecto C1· TimePlotNoFrameskip
 
-**08MIAR Aprendizaje por refuerzo** (VIU) · Proyecto *Time Plot No Frame Skip* · **Grupo 1**
+**08MIAR Aprendizaje por Refuerzo** (VIU) · Proyecto *Time Plot No Frame Skip* · **Grupo 1**
 
 Integrantes: **Mª Carmen Copé Soler**, **Alfredo González**, **Raúl Medina** y **Juan José Ferres**.
 
